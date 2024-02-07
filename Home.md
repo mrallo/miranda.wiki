@@ -1,1 +1,3 @@
-Welcome to the miranda wiki!
+Miranda is a pure, non-strict, polymorphic, higher order functional programming language designed by David Turner in 1983-1986.
+
+The language was widely taken up, both for research and for teaching, and had a strong influence on the subsequent development of the field, influencing in particular [the design of Haskell](Haskell-and-Miranda), to which it has many similarities. Miranda is however a simpler language. Here is a [short description](Short-description). For more detail you can read the Overview paper below, look at these [examples](http://miranda.org.uk/examples) of Miranda scripts, or read the definitions in the Miranda [standard environment](http://miranda.org.uk/stdenv.html).
