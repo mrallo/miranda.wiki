@@ -2,7 +2,7 @@ At the time Haskell was born, by far the most mature and widely used non-strict 
 
 Haskell's design was, therefore, strongly influenced by Miranda. At the time, Miranda was the fullest expression of a non-strict, purely functional language with a Hindley-Milner type system and algebraic data types---and that was precisely the kind of language that Haskell aspired to be. As a result, there are many similarities between the two languages, both in their basic approach (purity, higher order, laziness, static typing) and in their syntactic look and feel.
 
-Examples of the latter include: the equational style function definition, especially pattern-matching, guards and where clauses; algebraic types; the notation for lists and list comprehensions; writing pairs types as _(num, bool)_ rather than the _int*bool_ of ML; capitalisation of data constructors; lexically distinguished user-defined infix operators; the use of a layout rule; and the naming of many standard functions.
+Examples of the latter include: the equational style function definition, especially pattern-matching, guards and where clauses; algebraic types; the notation for lists and list comprehensions; writing pairs types as `(num, bool)` rather than the `int*bool` of ML; capitalisation of data constructors; lexically distinguished user-defined infix operators; the use of a layout rule; and the naming of many standard functions.
 
 
 ***
