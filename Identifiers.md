@@ -1,3 +1,5 @@
+The identifiers of the Miranda [standard environment](Standard-environment) are always in scope.
+```
 Appendfile
 Closefile
 Exit
@@ -99,3 +101,4 @@ zip3
 zip4
 zip5
 zip6
+```
