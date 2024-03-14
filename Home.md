@@ -6,4 +6,6 @@ The language was widely taken up, both for research and for teaching, and had a 
 
 [Papers about Miranda](Papers-about-Miranda)
 
+[Books](Books)
+
 Browsable version of UNIX manual page [mira.1](UNIX-manual-page)
