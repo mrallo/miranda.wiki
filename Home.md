@@ -8,4 +8,6 @@ The language was widely taken up, both for research and for teaching, and had a 
 
 [Books](Books)
 
+[Background papers](Background-Papers)
+
 Browsable version of UNIX manual page [mira.1](UNIX-manual-page)
