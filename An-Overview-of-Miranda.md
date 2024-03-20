@@ -1,8 +1,6 @@
 \
 ***FROM SIGPLAN NOTICES, 21(12):158-166, December 1986. © D. A. Turner***
 
-# An Overview of Miranda
-
 > David Turner\
 > Computing Laboratory\
 > University of Kent\
