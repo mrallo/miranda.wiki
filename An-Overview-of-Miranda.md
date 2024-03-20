@@ -1,4 +1,3 @@
-\
 ***FROM SIGPLAN NOTICES, 21(12):158-166, December 1986. © D. A. Turner***
 
 > David Turner\
@@ -219,6 +218,22 @@ of `answer` in the following script:
             answer = twice twice twice suc 0
             twice f x = f (f x)
             suc x = x + 1
+
+**Solution**. Here's a breakdown of the script:
+
+1. `suc n = n+1`: This is a function named `suc` that takes an argument `n` and returns the successor of `n`, which is `n+1`.
+
+2. `twice f n = f (f n)`: This is a higher-order function named `twice` that takes two arguments, a function `f` and a value `n`. It applies the function `f` twice to the value `n`.
+
+3. `ans = twice twice twice suc 0`: This is a function application that uses the previously defined functions. It applies the function `twice` three times to the function `suc` and the value `0`. 
+
+Here's how it works:
+
+- The innermost `twice suc 0` applies the function `suc` twice to `0`, resulting in `2`.
+- The next `twice twice suc 0` applies the function `twice suc` twice to `0`, which is equivalent to `twice suc (twice suc 0)`, resulting in `4`.
+- The outermost `twice twice twice suc 0` applies the function `twice twice suc` twice to `0`, which is equivalent to `twice twice suc (twice twice suc 0)`, resulting in `16`.
+
+So, `ans` will be `16`.
 
 Note that in Miranda every function of two or more arguments is actually
 a higher order function. This is very useful as it permits partial
