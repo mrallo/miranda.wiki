@@ -1,6 +1,6 @@
 1. _Simon Thompson, [Miranda: the Craft of Functional Programming](http://www.cs.kent.ac.uk/people/staff/sjt/Miranda_craft/), Addison-Wesley 1995_
 
-   This is available on a demand print basis from [Addison Wesley](http://vig.pearsoned.co.uk/catalog/academic/product/0,1144,0201422794-ABI,00.html)
+   ~~This is available on a demand print basis from [Addison Wesley](http://vig.pearsoned.co.uk/catalog/academic/product/0,1144,0201422794-ABI,00.html)~~
 
 
 2. _Chris Clack, Colin Myers & Ellen Poon, [Programming with Miranda](http://www.cs.ucl.ac.uk/teaching/3C11/book/book.html), Prentice Hall 1995_
